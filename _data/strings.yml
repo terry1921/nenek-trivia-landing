@@ -17,3 +17,6 @@ footer:
     - title: Términos y Condiciones
       url: /terms/
       target: _self
+    - title: Eliminar cuenta
+      url: /delete-account/
+      target: _self
