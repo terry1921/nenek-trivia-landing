@@ -65,3 +65,4 @@ exclude:
   - terms.html
   - icon.png
   - docs
+  - tests

@@ -9,3 +9,25 @@
   max-height: 100vh;
   object-fit: contain;
 }
+
+.account-deletion {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 24px 48px;
+  font-size: 16px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+
+  [hidden] { display: none !important; }
+  li { margin-bottom: 12px; }
+  .button { white-space: normal; line-height: 1.5; }
+  button:disabled { opacity: .5; cursor: not-allowed; }
+  a { text-decoration: underline; }
+  :focus-visible { outline: 3px solid #5a51fe; outline-offset: 4px; }
+  [data-account-details] { padding: 20px; border: 1px solid #d5d2e6; border-radius: 8px; background: #fff; }
+  [data-deletion-status] { padding: 16px 0; font-weight: 600; }
+  &__confirmation { display: flex; gap: 12px; margin: 24px 0; align-items: flex-start; cursor: pointer; }
+  &__confirmation input { flex-shrink: 0; margin-top: 6px; width: 20px; height: 20px; }
+  &__danger { background: #b42318; }
+  &__switch { background: none; border: 0; padding: 8px 0; color: #5a51fe; text-decoration: underline; cursor: pointer; }
+}
